@@ -31,9 +31,3 @@ The project identified Random Forest as the best-performing model based on the e
 1.  Upload the "Sleep\_health\_and\_lifestyle\_dataset.csv" file to your Colab environment.
 2.  Run the code cells sequentially in the notebook.
 
-## Further Steps
-
-*   Hyperparameter tuning of the best model.
-*   Exploring other advanced models.
-*   Feature engineering to create new informative features.
-*   Interpreting model insights to understand the factors contributing to sleep disorders.
