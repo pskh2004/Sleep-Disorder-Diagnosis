@@ -8,7 +8,7 @@ This project focuses on building a machine learning model to predict sleep disor
 
 The project followed these key steps:
 
-1.  **Data Loading:** Loaded the sleep health and lifestyle dataset into a pandas DataFrame.
+1.  **Data Loading:** Loaded the sleep health and lifestyle dataset into a pandas DataFrame from https://www.kaggle.com/datasets/mdsultanulislamovi/sleep-disorder-diagnosis-dataset.
 2.  **Data Preparation:** Handled categorical variables using Label Encoding and removed irrelevant columns.
 3.  **Feature Selection:** Used a correlation matrix and heatmap to identify and select important features for the model.
 4.  **Data Splitting:** Divided the dataset into training and testing sets.
